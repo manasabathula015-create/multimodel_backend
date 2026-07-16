@@ -2,7 +2,7 @@ fastapi
 uvicorn
 python-multipart
 gradio
-opencv-python
+opencv-python-headless
 Pillow
 google-genai
 textblob
