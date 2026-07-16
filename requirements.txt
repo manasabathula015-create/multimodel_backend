@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+gradio
+opencv-python
+Pillow
+google-genai
+textblob
+python-dotenv
