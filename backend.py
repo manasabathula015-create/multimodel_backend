@@ -3,11 +3,6 @@ from fastapi.responses import JSONResponse
 
 import os
 import shutil
-import cv2
-print("OpenCV Version:", getattr(cv2, "__version__", "No version"))
-print("OpenCV File:", getattr(cv2, "__file__", "No file"))
-print("Cascade Exists:", hasattr(cv2, "CascadeClassifier"))
-
 from PIL import Image
 from google import genai
 from textblob import TextBlob
